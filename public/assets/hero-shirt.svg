@@ -1,0 +1,38 @@
+<svg width="760" height="820" viewBox="0 0 760 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="18%" r="82%">
+      <stop offset="0" stop-color="#3a3a3d"/>
+      <stop offset="0.45" stop-color="#0e0e10"/>
+      <stop offset="1" stop-color="#020203"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="38" stdDeviation="34" flood-color="#000" flood-opacity=".9"/>
+    </filter>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop stop-color="#fff" stop-opacity=".1"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+  <path filter="url(#shadow)" d="M278 92c20 34 55 51 103 51 47 0 82-17 103-51l142 71c28 14 44 44 37 75l-45 196-104-21v300c0 30-24 54-54 54H302c-30 0-54-24-54-54V413l-105 21-45-196c-7-31 9-61 37-75l143-71Z" fill="url(#g)"/>
+  <path d="M278 92c20 34 55 51 103 51 47 0 82-17 103-51" stroke="#f5f5f5" stroke-opacity=".11" stroke-width="10" stroke-linecap="round"/>
+  <path d="M215 320c53 35 116 52 188 51 63-1 116-17 158-49" stroke="#fff" stroke-opacity=".055" stroke-width="4"/>
+  <path d="M261 189c74 46 164 47 238 2" stroke="#fff" stroke-opacity=".07" stroke-width="5"/>
+  <path d="M351 247c12 24 28 36 48 36s36-12 48-36" stroke="#fff" stroke-opacity=".09" stroke-width="6" stroke-linecap="round"/>
+  <path d="M293 373c55 20 116 20 182 0" stroke="#fff" stroke-opacity=".045" stroke-width="6" stroke-linecap="round"/>
+  <path d="M288 92c17 27 48 41 93 41 44 0 75-14 92-41l-20 78c-10 38-38 58-72 58-35 0-62-20-73-58l-20-78Z" fill="#070709"/>
+  <path d="M326 137c12 18 31 27 55 27s43-9 55-27" stroke="#fff" stroke-opacity=".14" stroke-width="7" stroke-linecap="round"/>
+  <path d="M280 92c10 19 26 33 48 42l-23 87c-20-43-29-86-25-129Z" fill="#111114"/>
+  <path d="M482 92c-10 19-26 33-48 42l23 87c20-43 29-86 25-129Z" fill="#111114"/>
+  <path d="M286 510c70 28 138 29 204 1" stroke="#fff" stroke-opacity=".04" stroke-width="9" stroke-linecap="round"/>
+  <path d="M248 413l-105 21-45-196c-7-31 9-61 37-75l143-71" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M514 413l104 21 45-196c7-31-9-61-37-75L484 92" stroke="url(#edge)" stroke-width="3"/>
+  <text x="380" y="455" text-anchor="middle" fill="#eeeeee" fill-opacity=".93" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="900" letter-spacing="8">ICANT</text>
+  <text x="380" y="501" text-anchor="middle" fill="#d8d8d8" fill-opacity=".55" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="5">MAKE IT HAPPEN</text>
+  <g opacity=".85">
+    <path d="M436 558c34-41 90-32 107 5-44 30-83 32-107-5Z" fill="#8e253e"/>
+    <path d="M431 552c-3 48-47 71-86 51 7-54 35-80 86-51Z" fill="#c95879"/>
+    <path d="M414 540c-46-4-67-45-48-79 51 8 75 35 48 79Z" fill="#672033"/>
+    <circle cx="425" cy="557" r="13" fill="#e9b6c6"/>
+  </g>
+</svg>
